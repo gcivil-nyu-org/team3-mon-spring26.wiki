@@ -83,5 +83,12 @@ Restaurants can view their composite neighborhood and restaurant scores, which s
 - As a restaurant, I want to view how my score changes over time so that I can track the impact of improvements I make.
 - As a restaurant, I want to read explanations or insights attached to the score so that I understand what actions might help me improve it.
 
+## Authentication & Access Control – Administrator
+Admins are responsible for maintaining secure access across the platform. While users and restaurants can create and manage their own credentials, Admins oversee authentication policies and intervene when necessary to prevent misuse, fraud, or unauthorized access. This includes reviewing suspicious login activity, approving business accounts where verification is required, and enforcing access controls across the system.
+
+- As an Admin, I want to verify restaurant business accounts so that only legitimate businesses can operate on the platform.
+- As an Admin, I want to suspend or deactivate accounts that violate platform policies so that misuse is prevented.
+- As an Admin, I want to monitor authentication logs so that suspicious behavior can be detected early.
+- As an Admin, I want to enforce security rules (e.g., mandatory password reset) so that platform access remains protected.
 
 
