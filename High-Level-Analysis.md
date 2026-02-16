@@ -15,6 +15,7 @@ In our program, Admins are system managers responsible for maintaining platform 
 ## Register/Login - User / restaurant / Admin
 Users can create accounts, securely log in, and manage their credentials to access personalized platform features.
 Restaurants have dedicated business accounts that allow them to securely access management features on the platform. Restaurant owners or managers can sign up using their business email and create credentials, then log in to manage their profiles, reviews, and communication. They can also recover access if they forget their password and apply extra security when necessary.
+Admins have secure administrative accounts that provide elevated access to platform governance and system management tools. Administrative access is restricted, verified, and protected with enhanced security controls to prevent unauthorized system manipulation.
 - As a user, I want to be able to create an account by providing my email, username, and password so that I can access the platform.
 - As a user, I want to log into my account using my credentials so that I can access my preferences and saved data.
 - As a user, I want to reset my password via email so that I can regain access if I forget it.
@@ -24,7 +25,10 @@ Restaurants have dedicated business accounts that allow them to securely access 
 - As a restaurant, I want to reset my password via email if I forget it so that I can regain access to my account.
 - As a restaurant, I want to update my login credentials (password, recovery email) so that my account remains secure.
 - As a restaurant, I want to log out of my account from any device so that unauthorized users cannot access my dashboard.
-
+- As an Admin, I want to log into a secure administrative account so that I can access system management features.
+- As an Admin, I want enhanced authentication measures (e.g., multi-factor authentication) so that administrative access is highly secure.
+- As an Admin, I want to manage or revoke access to administrative accounts so that only authorized personnel can control the platform.
+- As an Admin, I want to review login activity across user and restaurant accounts so that suspicious behavior can be detected and addressed.
 
 ## Preferences & Personalization - User
 Users can create and manage their taste preferences so the system can tailor results and recommendations.
