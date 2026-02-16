@@ -1,5 +1,0 @@
-User 
-
-Restaurant
-
-Administrator
