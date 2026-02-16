@@ -1,1 +1,1 @@
-[use_case_diagrams.pdf](https://github.com/user-attachments/files/25329416/use_case_diagrams.pdf)
+![WhatsApp Image 2026-02-10 at 23 04 16](https://github.com/user-attachments/assets/82b9ac6c-9561-4333-9991-1ef2c3ec2090)
