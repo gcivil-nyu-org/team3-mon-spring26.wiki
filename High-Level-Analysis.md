@@ -13,19 +13,31 @@ In our program, Admins are system managers responsible for maintaining platform 
 
 # Epics
 ## Register/Login
-User story
-As a user, I want to create an account, securely log in, reset my password if needed, and log out so that I can safely access and manage my personalized platform features.
+- As a user, I want to be able to create an account by providing my email, username, and password so that I can access the platform.
+- As a user, I want to log into my account using my credentials so that I can access my preferences and saved data.
+- As a user, I want to reset my password via email so that I can regain access if I forget it.
+- As a user, I want to log out of my account so that my information stays secure on shared devices.
 
-Acceptance criteria
-- Users can create an account by providing a valid email, username, and password.
-- Users can log in using their registered credentials.
-- Users can successfully log out from their account.
-- Appropriate error messages are shown for invalid inputs or failed authentication attempts.
+## Preferences & Personalization
+- As a user, I want to create a preference profile so the system understands my tastes.
+- As a user, I want to update my preferences anytime so recommendations stay relevant.
+- As a user, I want to view my saved preferences so I can understand how recommendations are generated.
 
-Definition of Done
-- Account registration, login, password reset, and logout functionalities are fully implemented and tested.
-- All forms include validation and display clear error/success messages.
-- Passwords are stored securely using encryption or hashing.
-- Unit tests passed.
-- Code reviewed.
-- Acceptance criteria met.
+## Search, Discovery & Comparison
+- As a user, I want to search for restaurants so I can find places to eat.
+- As a user, I want to compare neighborhoods so I can decide the best area to dine in.
+- As a user, I want to view restaurant composite scores so I can evaluate quality quickly.
+
+## Recommendations
+- As a user, I want to get personalized restaurant recommendations so I can discover new places.
+- As a user, I want recommendations to improve over time based on my activity so they become more accurate.
+
+## Reviews, Ratings & Feedback
+- As a user, I want to rate restaurants so I can express my satisfaction level.
+- As a user, I want to write reviews so I can describe my experience in detail.
+- As a user, I want to edit or delete my reviews so I can correct mistakes or update opinions.
+
+## Communication & Social Interaction
+- As a user, I want to chat with restaurants so I can ask questions or get more information.
+- As a user, I want to chat with friends so we can plan dining together.
+
