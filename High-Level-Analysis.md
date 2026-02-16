@@ -12,13 +12,13 @@ In our program, Restaurants are partner stakeholders who use the platform to rep
 In our program, Admins are system managers responsible for maintaining platform integrity, accuracy, and performance. Admins authenticate users and restaurants to ensure secure access and prevent fraudulent activity. They oversee user and restaurant management, including moderating accounts and handling reports. Admins manage the data pipeline by integrating external datasets (such as NYC Open Data), monitoring system data flow, and ensuring data consistency across the platform. They recompute composite scores to maintain fair and unbiased restaurant rankings. Through these responsibilities, Admins ensure the platform remains trustworthy, transparent, and operational for all users and restaurant partners.
 
 # Epics
-## Register/Login
+## Register/Login - User
 - As a user, I want to be able to create an account by providing my email, username, and password so that I can access the platform.
 - As a user, I want to log into my account using my credentials so that I can access my preferences and saved data.
 - As a user, I want to reset my password via email so that I can regain access if I forget it.
 - As a user, I want to log out of my account so that my information stays secure on shared devices.
 
-## Preferences & Personalization
+## Preferences & Personalization - User
 - As a user, I want to create a preference profile so the system understands my tastes.
 - As a user, I want to update my preferences anytime so recommendations stay relevant.
 - As a user, I want to view my saved preferences so I can understand how recommendations are generated.
