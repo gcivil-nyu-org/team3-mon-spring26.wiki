@@ -92,3 +92,33 @@ Admins are responsible for maintaining secure access across the platform. While 
 - As an Admin, I want to enforce security rules (e.g., mandatory password reset) so that platform access remains protected.
 
 
+## User & Restaurant Management – Administrator
+Admins oversee the lifecycle and behavior of user and restaurant accounts to maintain community standards and data integrity. They act as moderators and governance controllers, ensuring that content, profiles, and interactions comply with platform policies. This oversight function protects users, supports fair competition among restaurants, and preserves platform credibility.
+
+- As an Admin, I want to review flagged accounts or reported content so that inappropriate behavior can be addressed.
+- As an Admin, I want to edit or correct inaccurate restaurant information so that users are not misled.
+- As an Admin, I want to remove fraudulent reviews or spam content so that ratings remain trustworthy.
+- As an Admin, I want to view account history and activity logs so that moderation decisions are evidence-based.
+
+## Data Pipeline & System Data Management – Administrator
+Admins manage the underlying data infrastructure that powers the platform. This includes overseeing ingestion of external datasets (such as NYC Open Data), validating internal system data, and ensuring consistency across databases. Reliable data management ensures that recommendations, search results, and composite scores are accurate and up to date.
+
+- As an Admin, I want to trigger or monitor external data imports so that restaurant data remains current.
+- As an Admin, I want to detect and resolve data inconsistencies so that system outputs remain accurate.
+- As an Admin, I want to view the status of data processing jobs so that technical failures are addressed quickly.
+- As an Admin, I want to audit data updates so that changes can be traced and validated.
+
+## Composite Score Governance – Administrator
+Admins oversee the fairness and transparency of the composite scoring system used to evaluate restaurants and neighborhoods. While scores are algorithmically generated, Admins ensure that recalculations occur when necessary and that scoring inputs are valid and unbiased. This governance function protects the credibility of rankings and reinforces user trust.
+
+- As an Admin, I want to recompute composite scores when data changes so that rankings reflect current information.
+- As an Admin, I want to validate the scoring logic and weight distribution so that evaluations remain fair.
+- As an Admin, I want to maintain historical score records so that trends can be audited over time.
+- As an Admin, I want to investigate anomalies in scoring so that manipulation or errors can be corrected.
+
+## System Monitoring & Platform Integrity – Administrator
+Admins are responsible for ensuring overall system reliability and operational performance. This includes monitoring platform health, identifying technical failures, and ensuring that user-facing features remain functional. By maintaining system integrity, Admins safeguard the user and restaurant experience.
+
+- As an Admin, I want to monitor system performance metrics so that downtime or slow responses can be addressed.
+- As an Admin, I want to receive alerts for system errors so that issues are resolved promptly.
+- As an Admin, I want to review audit logs of key system actions so that transparency and accountability are maintained.
