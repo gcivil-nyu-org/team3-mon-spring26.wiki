@@ -1,3 +1,4 @@
+<img width="498" height="662" alt="usecase_diagram" src="https://github.com/user-attachments/assets/85190ed9-44e4-45d1-84c5-55473c26a805" />
 
 ***
 
