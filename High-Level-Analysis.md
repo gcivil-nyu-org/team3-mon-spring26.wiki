@@ -1,5 +1,6 @@
 # High-Level Context Diagram
-<img width="498" height="662" alt="usecase_diagram" src="https://github.com/user-attachments/assets/85190ed9-44e4-45d1-84c5-55473c26a805" />
+![high_level_context_diagram](https://github.com/user-attachments/assets/ff89f1c6-6a7b-4bd4-8e09-1cd48f8b3781)
+
 
 ***
 
