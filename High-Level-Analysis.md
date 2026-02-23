@@ -75,11 +75,9 @@ Restaurants, users, and administrators can create and manage secure accounts and
 
 ## Give and Receive Recommendations- User
 
-Users can receive smart, personalized restaurant recommendations based on their taste palette, stated preferences, and past activity on the platform. The system analyzes factors such as favorite cuisines, price sensitivity, dietary restrictions, ratings, and interactions to suggest restaurants and neighborhoods that best match each user’s profile. Over time, the recommendation engine learns from user behavior such as searches, visits, and reviews to refine suggestions and make them increasingly relevant and helpful.
+Users can receive smart, personalized restaurant recommendations based on their taste palette, stated preferences, and past activity on the platform. The system analyzes factors such as favorite cuisines, budget range, dietary restrictions, past ratings, and browsing or review history to suggest restaurants and neighborhoods that best match each user’s profile. Over time, the recommendation engine continuously learns from user behavior such as searches, visits, ratings, and reviews to refine suggestions and make them increasingly relevant, accurate, and aligned with changing tastes. This capability helps users quickly discover new places they are likely to enjoy without manually filtering all available options.
 
-* Recommend restaurants based on taste palette - As a user, I want the system to recommend restaurants that match my taste palette (cuisine, budget, and dietary preferences) so that I can quickly find places that fit my style without manually filtering everything.
-
-* Personalized suggestions from preferences and activity - As a user, I want to receive personalized restaurant suggestions based on my saved preferences and my activity on the platform so that the recommendations feel tailored to me rather than generic
-
-* Recommendations that improve over time - As a user, I want my recommendations to improve over time as I rate, review, and interact with restaurants so that the system becomes more accurate and better at predicting what I will enjoy
+* As a user, I want the system to recommend restaurants that match my taste palette (cuisine, budget, and dietary preferences) so that I can quickly find places that fit my style without manually filtering everything.
+* As a user, I want to receive personalized restaurant suggestions based on my saved preferences and my activity on the platform so that the recommendations feel tailored to me rather than generic.
+* As a user, I want my recommendations to improve over time as I rate, review, and interact with restaurants so that the system becomes more accurate and better at predicting what I will enjoy.
 
