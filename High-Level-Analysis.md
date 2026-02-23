@@ -89,42 +89,28 @@ Restaurants can view their composite neighborhood and restaurant scores, which s
 - As a restaurant, I want to view how my score changes over time so that I can track the impact of improvements I make.
 - As a restaurant, I want to read explanations or insights attached to the score so that I understand what actions might help me improve it.
 
-## Authentication & Access Control – Administrator
-Admins are responsible for maintaining secure access across the platform. While users and restaurants can create and manage their own credentials, Admins oversee authentication policies and intervene when necessary to prevent misuse, fraud, or unauthorized access. This includes reviewing suspicious login activity, approving business accounts where verification is required, and enforcing access controls across the system.
+## Maintain the Platform – Administrator
 
-- As an Admin, I want to verify restaurant business accounts so that only legitimate businesses can operate on the platform.
-- As an Admin, I want to suspend or deactivate accounts that violate platform policies so that misuse is prevented.
-- As an Admin, I want to monitor authentication logs so that suspicious behavior can be detected early.
-- As an Admin, I want to enforce security rules (e.g., mandatory password reset) so that platform access remains protected.
+Admins are responsible for ensuring the security, integrity, reliability, and fairness of the entire platform. They oversee secure authentication and access control to prevent unauthorized activity, manage the lifecycle and conduct of user and restaurant accounts, supervise the platform’s data infrastructure and external integrations, govern the composite scoring system to ensure unbiased evaluations, and monitor overall system performance to maintain operational stability.
 
+Through centralized oversight of security, moderation, data accuracy, scoring transparency, and system health, Admins safeguard user trust, protect restaurant credibility, and ensure the platform remains accurate, compliant, and fully functional.
 
-## User & Restaurant Management – Administrator
-Admins oversee the lifecycle and behavior of user and restaurant accounts to maintain community standards and data integrity. They act as moderators and governance controllers, ensuring that content, profiles, and interactions comply with platform policies. This oversight function protects users, supports fair competition among restaurants, and preserves platform credibility.
+- As an Admin, I want to verify and control account access (including approving business accounts and enforcing security policies) so that unauthorized or fraudulent use is prevented.
 
-- As an Admin, I want to review flagged accounts or reported content so that inappropriate behavior can be addressed.
-- As an Admin, I want to edit or correct inaccurate restaurant information so that users are not misled.
-- As an Admin, I want to remove fraudulent reviews or spam content so that ratings remain trustworthy.
-- As an Admin, I want to view account history and activity logs so that moderation decisions are evidence-based.
+- As an Admin, I want to monitor authentication logs and suspicious activity so that potential security threats are detected and addressed early.
 
-## Data Pipeline & System Data Management – Administrator
-Admins manage the underlying data infrastructure that powers the platform. This includes overseeing ingestion of external datasets (such as NYC Open Data), validating internal system data, and ensuring consistency across databases. Reliable data management ensures that recommendations, search results, and composite scores are accurate and up to date.
+- As an Admin, I want to review reported content, moderate accounts, and correct inaccurate information so that community standards and data integrity are maintained.
 
-- As an Admin, I want to trigger or monitor external data imports so that restaurant data remains current.
-- As an Admin, I want to detect and resolve data inconsistencies so that system outputs remain accurate.
-- As an Admin, I want to view the status of data processing jobs so that technical failures are addressed quickly.
-- As an Admin, I want to audit data updates so that changes can be traced and validated.
+- As an Admin, I want to remove fraudulent reviews or spam and review account histories so that moderation decisions are fair and evidence-based.
 
-## Composite Score Governance – Administrator
-Admins oversee the fairness and transparency of the composite scoring system used to evaluate restaurants and neighborhoods. While scores are algorithmically generated, Admins ensure that recalculations occur when necessary and that scoring inputs are valid and unbiased. This governance function protects the credibility of rankings and reinforces user trust.
+- As an Admin, I want to oversee data ingestion processes, including external datasets, so that system information remains current and consistent.
 
-- As an Admin, I want to recompute composite scores when data changes so that rankings reflect current information.
-- As an Admin, I want to validate the scoring logic and weight distribution so that evaluations remain fair.
-- As an Admin, I want to maintain historical score records so that trends can be audited over time.
-- As an Admin, I want to investigate anomalies in scoring so that manipulation or errors can be corrected.
+- As an Admin, I want to detect and resolve data inconsistencies and audit data updates so that recommendations and rankings remain accurate.
 
-## System Monitoring & Platform Integrity – Administrator
-Admins are responsible for ensuring overall system reliability and operational performance. This includes monitoring platform health, identifying technical failures, and ensuring that user-facing features remain functional. By maintaining system integrity, Admins safeguard the user and restaurant experience.
+- As an Admin, I want to recompute composite scores and validate scoring logic so that restaurant evaluations remain transparent and unbiased.
 
-- As an Admin, I want to monitor system performance metrics so that downtime or slow responses can be addressed.
-- As an Admin, I want to receive alerts for system errors so that issues are resolved promptly.
-- As an Admin, I want to review audit logs of key system actions so that transparency and accountability are maintained.
+- As an Admin, I want to maintain historical scoring records and investigate anomalies so that trends can be audited and manipulation is prevented.
+
+- As an Admin, I want to monitor system performance and receive alerts for technical failures so that downtime and service disruptions are minimized.
+
+- As an Admin, I want to review system-wide audit logs so that platform operations remain transparent and accountable.
