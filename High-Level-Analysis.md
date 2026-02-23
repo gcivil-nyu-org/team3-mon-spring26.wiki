@@ -81,3 +81,14 @@ Users can receive smart, personalized restaurant recommendations based on their 
 * As a user, I want to receive personalized restaurant suggestions based on my saved preferences and my activity on the platform so that the recommendations feel tailored to me rather than generic.
 * As a user, I want my recommendations to improve over time as I rate, review, and interact with restaurants so that the system becomes more accurate and better at predicting what I will enjoy.
 
+## Search, Filter, and Compare Restaurants – User
+
+Users can actively explore restaurants on the platform by searching, filtering, sorting, and comparing dining options based on structured restaurant data, user-generated reviews, and composite performance indicators. While recommendations provide automated suggestions, this feature gives users direct control over discovery. Users can search by name or neighborhood and apply filters such as cuisine type, price range, dietary accommodations, rating thresholds, availability status, and composite score. Results dynamically reflect updated restaurant data and scoring information. Users can also sort results based on rating, composite score, price, or popularity, and compare multiple restaurants side-by-side, including composite score breakdowns and key attributes, to support informed and data-driven dining decisions.
+
+*As a user, I want to search for restaurants by name, keyword, or neighborhood so that I can quickly find relevant options.
+*As a user, I want to filter restaurants by cuisine type, price range, dietary accommodations, rating threshold, availability status, and composite score so that I can narrow results according to my needs.
+*As a user, I want to sort restaurant results by rating, composite score, price, or popularity so that I can prioritize what matters most in a given situation.
+*As a user, I want to compare multiple restaurants side-by-side, including key details and composite score breakdowns, so that I can evaluate differences before making a decision.
+*As a user, I want search results to reflect accurate and up-to-date restaurant information so that my decisions are based on reliable data.
+
+
