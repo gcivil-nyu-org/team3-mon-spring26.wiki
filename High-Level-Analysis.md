@@ -25,63 +25,6 @@ Restaurants can communicate directly with users to answer questions, handle spec
 * As a user, I want to chat with restaurants so I can ask questions or get more information.
 * As a user, I want to chat with friends so we can plan dining together.
 
-## Preferences & Personalization - User
-Users can create and manage their taste preferences so the system can tailor results and recommendations.
-- As a user, I want to create a preference profile so the system understands my tastes.
-- As a user, I want to update my preferences anytime so recommendations stay relevant.
-- As a user, I want to view my saved preferences so I can understand how recommendations are generated.
-
-## Search, Discovery & Comparison - User
-Users can explore restaurants and compare options to make informed dining decisions.
-- As a user, I want to search for restaurants so I can find places to eat.
-- As a user, I want to compare neighborhoods so I can decide the best area to dine in.
-- As a user, I want to view restaurant composite scores so I can evaluate quality quickly.
-
-## Recommendations - User
-Users receive personalized suggestions based on their preferences and activity.
-- As a user, I want to get personalized restaurant recommendations so I can discover new places.
-- As a user, I want recommendations to improve over time based on my activity so they become more accurate.
-
-## Reviews, Ratings & Feedback - User
-Users can share their experiences to help others make better decisions and contribute to the community.
-- As a user, I want to rate restaurants so I can express my satisfaction level.
-- As a user, I want to write reviews so I can describe my experience in detail.
-- As a user, I want to edit or delete my reviews so I can correct mistakes or update opinions.
-
-## Communication & Social Interaction - User
-Users can communicate with restaurants and others to enhance their dining experience.
-- As a user, I want to chat with restaurants so I can ask questions or get more information.
-- As a user, I want to chat with friends so we can plan dining together.
-
-## CRUD Restaurant Profile – Restaurant
-Restaurants can create and maintain a rich, accurate profile so that users see up‑to‑date information when choosing where to dine. The restaurant profile includes core details such as name, location, cuisine type, price range, operating hours, contact information, and photos. Restaurant owners can update their information as their menu, branding, or hours change, and can remove outdated content to keep the page clean and trustworthy.
-As a restaurant, I want to create a restaurant profile with basic information (name, address, cuisine, price range, contact details) so that users can discover my business.
-- As a restaurant, I want to upload and update photos of my restaurant and dishes so that my page looks appealing and informative.
-- As a restaurant, I want to edit my profile details (description, location, business hours, phone number, website) so that my information stays current.
-- As a restaurant, I want to mark certain fields as temporarily unavailable (e.g., closed for renovation) so users are not misled.
-- As a restaurant, I want to deactivate or delete my restaurant profile if I no longer wish to appear on the platform.
-
-## Respond to User Reviews – Restaurant
-A business account allows restaurants to engage with customer feedback and manage their reputation on the platform. Restaurants can read individual reviews and overall ratings, understand recurring issues or compliments, and respond publicly to show that they are listening and improving. This two‑way interaction helps build trust and encourages more constructive feedback from diners.
-- As a restaurant, I want to see all reviews and ratings left by users so that I can understand customer satisfaction and pain points.
-- As a restaurant, I want to respond publicly to user reviews so that I can clarify issues, thank customers, and demonstrate good customer service.
-- As a restaurant, I want to view a history of my responses so I can track how I have addressed user feedback over time.
-
-## Communication with Users – Restaurant
-Restaurants can communicate directly with users to answer questions, handle special requests, and share important updates. This communication channel may include messaging or chat features that support one‑to‑one conversations, enabling restaurants to personalize service for students and community members. By staying responsive, restaurants can strengthen relationships with diners and encourage repeat visits.
-- As a restaurant, I want to send and receive messages from users so that I can answer questions about menu items, reservations, or dietary needs.
-- As a restaurant, I want to view past conversations with a user so that I have context for ongoing interactions.
-- As a restaurant, I want to control my communication settings (e.g., enable/disable messages, set office hours for replies) so that expectations around response times are clear.
-- As a restaurant, I want to receive notifications when I get a new message so that I can respond promptly.
-
-## View Composite Score – Restaurant and User
-Restaurants can view their composite neighborhood and restaurant scores, which summarize factors such as availability, affordability, cuisine diversity, and hygiene. By seeing how they rank in their neighborhood and across the city, restaurants can understand their competitive position and identify areas where improvement could attract more users. Visualizations and breakdowns help them interpret why they received a particular score.
-- As a restaurant, I want to view my restaurant’s composite score so that I can understand how my business is evaluated on the platform.
-- As a restaurant, I want to see a breakdown of the score components (e.g., hygiene, affordability, availability, cuisine diversity) so that I know which areas are strong or weak.
-- As a restaurant, I want to compare my score with the average score in my neighborhood so that I can see how I perform relative to nearby competitors.
-- As a restaurant, I want to view how my score changes over time so that I can track the impact of improvements I make.
-- As a restaurant, I want to read explanations or insights attached to the score so that I understand what actions might help me improve it.
-
 ## Maintain the Platform – Administrator
 
 Admins are responsible for ensuring the security, integrity, reliability, and fairness of the entire platform. They oversee secure authentication and access control to prevent unauthorized activity, manage the lifecycle and conduct of user and restaurant accounts, supervise the platform’s data infrastructure and external integrations, govern the composite scoring system to ensure unbiased evaluations, and monitor overall system performance to maintain operational stability.
