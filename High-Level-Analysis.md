@@ -41,3 +41,36 @@ Through centralized oversight of security, moderation, data accuracy, scoring tr
 - As an Admin, I want to maintain historical scoring records and investigate anomalies so that trends can be audited and manipulation is prevented.
 - As an Admin, I want to monitor system performance and receive alerts for technical failures so that downtime and service disruptions are minimized.
 - As an Admin, I want to review system-wide audit logs so that platform operations remain transparent and accountable.
+
+## Manage Profile - User, Restaurant, Admin
+
+Restaurants, users, and administrators can create and manage secure accounts and maintain personalized or business profiles that support tailored experiences, accurate information sharing, and platform governance. Users can register, securely log in, and manage their credentials to access personalized features such as saved preferences and recommendations. They can update their taste preferences over time and view stored preferences to better understand how recommendations are generated. Restaurants have dedicated business accounts that allow them to securely access management tools and maintain a rich, accurate restaurant profile containing information such as location, cuisine, pricing, operating hours, contact details, and photos. Keeping profiles updated ensures diners receive reliable information and helps restaurants present their business effectively. Restaurants may also temporarily modify availability information or deactivate their profiles when necessary. Additionally, restaurants can view composite performance scores summarizing factors such as hygiene, affordability, availability, and cuisine diversity, along with breakdowns, comparisons, and historical trends that provide actionable insights. Administrators access the platform through secure administrative accounts with enhanced authentication controls, enabling governance, monitoring, and protection of system integrity. Together, authentication, profile management, personalization, and performance visibility create a unified profile management experience across all platform roles.
+
+* As a user, I want to be able to create an account by providing my email, username, and password so that I can access the platform.
+* As a user, I want to log into my account using my credentials so that I can access my preferences and saved data.
+* As a user, I want to reset my password via email so that I can regain access if I forget it.
+* As a user, I want to log out of my account so that my information stays secure on shared devices.
+* As a user, I want to create a preference profile so the system understands my tastes.
+* As a user, I want to update my preferences anytime so recommendations stay relevant.
+* As a user, I want to view my saved preferences so I can understand how recommendations are generated.
+
+* As a restaurant, I want to sign up for a business account using a business email, restaurant name, and password so that I can manage my restaurant on the platform.
+* As a restaurant, I want to log into my account using my credentials so that I can access my restaurant dashboard.
+* As a restaurant, I want to reset my password via email if I forget it so that I can regain access to my account.
+* As a restaurant, I want to update my login credentials (password, recovery email) so that my account remains secure.
+* As a restaurant, I want to log out of my account from any device so that unauthorized users cannot access my dashboard.
+* As a restaurant, I want to create a restaurant profile with basic information (name, address, cuisine, price range, contact details) so that users can discover my business.
+* As a restaurant, I want to upload and update photos of my restaurant and dishes so that my page looks appealing and informative.
+* As a restaurant, I want to edit my profile details (description, location, business hours, phone number, website) so that my information stays current.
+* As a restaurant, I want to mark certain fields as temporarily unavailable (e.g., closed for renovation) so users are not misled.
+* As a restaurant, I want to deactivate or delete my restaurant profile if I no longer wish to appear on the platform.
+* As a restaurant, I want to view my restaurant’s composite score so that I can understand how my business is evaluated on the platform.
+* As a restaurant, I want to see a breakdown of score components (e.g., hygiene, affordability, availability, cuisine diversity) so that I know which areas are strong or weak.
+* As a restaurant, I want to compare my score with the average score in my neighborhood so that I can see how I perform relative to nearby competitors.
+* As a restaurant, I want to view how my score changes over time so that I can track the impact of improvements I make.
+* As a restaurant, I want to read explanations or insights attached to the score so that I understand what actions might help me improve it.
+
+* As an Admin, I want to log into a secure administrative account so that I can access system management features.
+* As an Admin, I want enhanced authentication measures (e.g., multi-factor authentication) so that administrative access is highly secure.
+* As an Admin, I want to manage or revoke access to administrative accounts so that only authorized personnel can control the platform.
+* As an Admin, I want to review login activity across user and restaurant accounts so that suspicious behavior can be detected and addressed.
