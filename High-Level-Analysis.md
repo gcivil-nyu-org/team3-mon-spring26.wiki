@@ -96,21 +96,12 @@ Admins are responsible for ensuring the security, integrity, reliability, and fa
 Through centralized oversight of security, moderation, data accuracy, scoring transparency, and system health, Admins safeguard user trust, protect restaurant credibility, and ensure the platform remains accurate, compliant, and fully functional.
 
 - As an Admin, I want to verify and control account access (including approving business accounts and enforcing security policies) so that unauthorized or fraudulent use is prevented.
-
 - As an Admin, I want to monitor authentication logs and suspicious activity so that potential security threats are detected and addressed early.
-
 - As an Admin, I want to review reported content, moderate accounts, and correct inaccurate information so that community standards and data integrity are maintained.
-
 - As an Admin, I want to remove fraudulent reviews or spam and review account histories so that moderation decisions are fair and evidence-based.
-
 - As an Admin, I want to oversee data ingestion processes, including external datasets, so that system information remains current and consistent.
-
 - As an Admin, I want to detect and resolve data inconsistencies and audit data updates so that recommendations and rankings remain accurate.
-
 - As an Admin, I want to recompute composite scores and validate scoring logic so that restaurant evaluations remain transparent and unbiased.
-
 - As an Admin, I want to maintain historical scoring records and investigate anomalies so that trends can be audited and manipulation is prevented.
-
 - As an Admin, I want to monitor system performance and receive alerts for technical failures so that downtime and service disruptions are minimized.
-
 - As an Admin, I want to review system-wide audit logs so that platform operations remain transparent and accountable.
