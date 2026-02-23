@@ -72,3 +72,14 @@ Restaurants, users, and administrators can create and manage secure accounts and
 * As an Admin, I want enhanced authentication measures (e.g., multi-factor authentication) so that administrative access is highly secure.
 * As an Admin, I want to manage or revoke access to administrative accounts so that only authorized personnel can control the platform.
 * As an Admin, I want to review login activity across user and restaurant accounts so that suspicious behavior can be detected and addressed.
+
+## Give and Receive Recommendations- User
+
+Users can receive smart, personalized restaurant recommendations based on their taste palette, stated preferences, and past activity on the platform. The system analyzes factors such as favorite cuisines, price sensitivity, dietary restrictions, ratings, and interactions to suggest restaurants and neighborhoods that best match each user’s profile. Over time, the recommendation engine learns from user behavior such as searches, visits, and reviews to refine suggestions and make them increasingly relevant and helpful.
+
+* Recommend restaurants based on taste palette - As a user, I want the system to recommend restaurants that match my taste palette (cuisine, budget, and dietary preferences) so that I can quickly find places that fit my style without manually filtering everything.
+
+* Personalized suggestions from preferences and activity - As a user, I want to receive personalized restaurant suggestions based on my saved preferences and my activity on the platform so that the recommendations feel tailored to me rather than generic
+
+* Recommendations that improve over time - As a user, I want my recommendations to improve over time as I rate, review, and interact with restaurants so that the system becomes more accurate and better at predicting what I will enjoy
+
