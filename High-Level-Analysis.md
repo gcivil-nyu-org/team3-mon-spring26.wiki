@@ -53,7 +53,6 @@ Restaurants, users, and administrators can create and manage secure accounts and
 * As a user, I want to create a preference profile so the system understands my tastes.
 * As a user, I want to update my preferences anytime so recommendations stay relevant.
 * As a user, I want to view my saved preferences so I can understand how recommendations are generated.
-
 * As a restaurant, I want to sign up for a business account using a business email, restaurant name, and password so that I can manage my restaurant on the platform.
 * As a restaurant, I want to log into my account using my credentials so that I can access my restaurant dashboard.
 * As a restaurant, I want to reset my password via email if I forget it so that I can regain access to my account.
@@ -69,7 +68,6 @@ Restaurants, users, and administrators can create and manage secure accounts and
 * As a restaurant, I want to compare my score with the average score in my neighborhood so that I can see how I perform relative to nearby competitors.
 * As a restaurant, I want to view how my score changes over time so that I can track the impact of improvements I make.
 * As a restaurant, I want to read explanations or insights attached to the score so that I understand what actions might help me improve it.
-
 * As an Admin, I want to log into a secure administrative account so that I can access system management features.
 * As an Admin, I want enhanced authentication measures (e.g., multi-factor authentication) so that administrative access is highly secure.
 * As an Admin, I want to manage or revoke access to administrative accounts so that only authorized personnel can control the platform.
