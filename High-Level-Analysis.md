@@ -83,10 +83,16 @@ Users can receive smart, personalized restaurant recommendations based on their 
 
 ## Search, Filter, and Compare Restaurants – User
 
-Users can actively explore restaurants on the platform by searching, filtering, sorting, and comparing dining options based on structured restaurant data, user-generated reviews, and composite performance indicators. While recommendations provide automated suggestions, this feature gives users direct control over discovery. Users can search by name or neighborhood and apply filters such as cuisine type, price range, dietary accommodations, rating thresholds, availability status, and composite score. Results dynamically reflect updated restaurant data and scoring information. Users can also sort results based on rating, composite score, price, or popularity, and compare multiple restaurants side-by-side, including composite score breakdowns and key attributes, to support informed and data-driven dining decisions.
+Users can actively explore restaurants on the platform by searching, filtering, sorting, and comparing dining options based on structured restaurant data and composite performance indicators. While the recommendation engine provides automated suggestions, this functionality enables users to directly control how they discover restaurants using specific criteria relevant to their needs. Users can search for restaurants by name, keyword, or neighborhood, and apply filters such as cuisine type, price range, dietary accommodations, rating thresholds, availability status, and composite score. Search results dynamically update to reflect selected filters and ensure accurate, relevant results based on the current restaurant database and scoring system.
+Users can also sort search results by rating, composite score, price range, distance, or popularity to prioritize what matters most in a given context. Additionally, users can select multiple restaurants and compare them side-by-side, reviewing key information such as cuisine type, price range, operating hours, user ratings, and composite score breakdowns. This functionality supports informed decision-making by allowing users to evaluate options using both individual restaurant attributes and neighborhood performance data.
 
-* As a user, I want to search for restaurants by name, keyword, or neighborhood so that I can quickly find relevant options.
-* As a user, I want to filter restaurants by cuisine type, price range, dietary accommodations, rating threshold, availability status, and composite score so that I can narrow results according to my needs.
-* As a user, I want to sort restaurant results by rating, composite score, price, or popularity so that I can prioritize what matters most in a given situation.
-* As a user, I want to compare multiple restaurants side-by-side, including key details and composite score breakdowns, so that I can evaluate differences before making a decision.
-* As a user, I want search results to reflect accurate and up-to-date restaurant information so that my decisions are based on reliable data.
+* As a user, I want to search for restaurants by name or keyword so that I can quickly find a specific restaurant.
+* As a user, I want to search for restaurants by neighborhood so that I can explore dining options within a specific area.
+* As a user, I want to filter restaurants by cuisine type so that I can narrow results to food categories I prefer.
+* As a user, I want to filter restaurants by price range so that I can stay within my budget.
+* As a user, I want to filter restaurants by dietary accommodations so that I can find options that match my dietary needs.
+* As a user, I want to filter restaurants by rating threshold so that I can prioritize highly rated places.
+* As a user, I want to filter restaurants by composite score so that I can identify restaurants that perform well across evaluation factors.
+* As a user, I want to filter restaurants by availability status (e.g., open now) so that I do not select a closed restaurant.
+* As a user, I want to sort restaurant results by rating, composite score, price, or popularity so that I can prioritize what matters most to me.
+* As a user, I want to compare multiple restaurants side-by-side so that I can evaluate differences in pricing, ratings, cuisine type, hours of operation, and composite performance before making a decision.
